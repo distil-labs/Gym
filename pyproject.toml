@@ -482,7 +482,7 @@ codec = [
 ]
 
 [build-system]
-requires = ["setuptools>=61", "setuptools-scm"]
+requires = ["setuptools>=84.1.0", "setuptools-scm"]
 build-backend = "setuptools.build_meta"
 
 [tool.uv]
