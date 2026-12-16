@@ -228,7 +228,7 @@ nest-asyncio==1.6.0
 networkx==3.6.1
 nlopt==2.10.0
 nltk==3.9.4
-notebook==7.5.5
+notebook==7.6.3
 notebook_shim==0.2.4
 numba==0.65.0
 numexpr==2.14.1
